@@ -405,7 +405,7 @@ EXPLAIN ANALYZE действительно выполняет запрос и д
 Сначала заполни 01.sql, проверяй только его:
 
 ```bash
-.venv/bin/python exercises/lesson_10.py --task 1
+.venv/bin/python exercises/block_00_tools/lesson_10.py --task 1
 ```
 
 --task 1 — номер проверяемого задания. Проверка печатает строки и сообщает OK

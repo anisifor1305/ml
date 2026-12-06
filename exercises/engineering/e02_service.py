@@ -1,7 +1,7 @@
 """E02: локальный сервис тональности текста, этапы 1–3 выполнены.
 
 Обычный запуск:
-    .venv/bin/python exercises/e02_service.py
+    .venv/bin/python exercises/engineering/e02_service.py
 
 Сервер работает до Ctrl+C. Адрес: http://127.0.0.1:8000
 Маршруты: GET /health, POST /inspect и POST /predict.

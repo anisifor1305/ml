@@ -1,6 +1,6 @@
 """Занятие 12: качество данных. Реализуй четыре функции с TODO.
 
-Запуск: .venv/bin/python exercises/lesson_12.py
+Запуск: .venv/bin/python exercises/block_00_tools/lesson_12.py
 Сначала прочитай docs/ПРАКТИКА_12_КАЧЕСТВО_ДАННЫХ.md.
 Даты уже загружаются как datetime. Исходные таблицы не менять.
 """
@@ -9,8 +9,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATA = Path(__file__).resolve().parent / "data" / "lesson_12"
-OUTPUT = Path(__file__).resolve().parent / "outputs" / "lesson_12"
+DATA = Path(__file__).resolve().parents[1] / "data" / "lesson_12"
+OUTPUT = Path(__file__).resolve().parents[1] / "outputs" / "lesson_12"
 SNAPSHOT = pd.Timestamp("2026-11-20 12:00:00")
 
 

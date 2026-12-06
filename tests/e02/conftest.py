@@ -10,7 +10,7 @@ from unittest.mock import patch
 import pytest
 from fastapi.testclient import TestClient
 
-from exercises import e02_service
+from exercises.engineering import e02_service
 
 
 def fake_classifier(text, **kwargs):

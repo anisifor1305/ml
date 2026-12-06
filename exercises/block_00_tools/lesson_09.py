@@ -1,6 +1,6 @@
 """Занятие 09: визуализация и EDA. Реализуй только функции с TODO.
 
-Запуск: .venv/bin/python exercises/lesson_09.py
+Запуск: .venv/bin/python exercises/block_00_tools/lesson_09.py
 Данные синтетические; одна строка — клиент за один фиксированный месяц.
 Пропуски не заполнять нулём, строки и выбросы без обоснования не удалять.
 Графики сохраняет main; в заданиях возвращай объекты Figure / PairGrid.
@@ -17,7 +17,7 @@ import pandas as pd  # noqa: E402
 import seaborn as sns  # noqa: E402
 from matplotlib.figure import Figure  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "lesson_09_customers.csv"
 OUTPUT = ROOT / "outputs" / "lesson_09"
 NUMERIC = ["age", "visits", "spend_rub", "satisfaction", "refunds"]

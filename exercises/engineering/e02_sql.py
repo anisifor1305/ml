@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "exercises" / "data" / "e02"
 TASKS = ROOT / "exercises" / "sql" / "e02"
 OUTPUT = ROOT / "exercises" / "outputs" / "e02"

@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np
 from omegaconf import DictConfig, OmegaConf
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG = ROOT / "configs" / "lesson_13.yaml"
 DEFAULT_OUTPUT = ROOT / "exercises" / "outputs" / "lesson_13" / "run_01"
 LOGGER = logging.getLogger("lesson13")

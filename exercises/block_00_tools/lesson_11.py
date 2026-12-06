@@ -5,7 +5,7 @@ from pathlib import Path
 
 from lesson_10 import check
 
-TASKS = Path(__file__).resolve().parent / "sql" / "lesson_11"
+TASKS = Path(__file__).resolve().parents[1] / "sql" / "lesson_11"
 
 
 def main():

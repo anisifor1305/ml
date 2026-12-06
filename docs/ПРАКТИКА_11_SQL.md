@@ -12,7 +12,7 @@
 Проверить первое задание:
 
 ```bash
-.venv/bin/python exercises/lesson_11.py --task 1
+.venv/bin/python exercises/block_00_tools/lesson_11.py --task 1
 ```
 
 Без `--task` скрипт проверяет все восемь файлов по порядку. Для Docker добавь

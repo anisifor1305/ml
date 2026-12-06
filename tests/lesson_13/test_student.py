@@ -6,7 +6,7 @@
 
 import numpy as np
 
-from exercises.lesson_13 import distances_from_lesson_06
+from exercises.block_00_tools.lesson_13 import distances_from_lesson_06
 
 
 def test_known_distance():

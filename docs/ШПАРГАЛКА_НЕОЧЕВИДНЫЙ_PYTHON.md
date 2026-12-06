@@ -191,7 +191,7 @@ tags: Optional[list[str]] = None
 ## Ruff: правило не важнее смысла
 
 ```bash
-.venv/bin/python -m ruff format exercises/lesson_03.py
+.venv/bin/python -m ruff format exercises/block_00_tools/lesson_03.py
 .venv/bin/python -m ruff check exercises/
 ```
 

@@ -15,7 +15,7 @@ import numpy as np  # noqa: E402, F401
 import pandas as pd  # noqa: E402
 import seaborn as sns  # noqa: E402, F401
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "exercises" / "data" / "e02" / "trips.csv"
 OUTPUT = ROOT / "exercises" / "outputs" / "e02" / "eda"
 

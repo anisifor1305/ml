@@ -35,7 +35,7 @@ Score — оценка категории моделью, не гарантия 
 В первом терминале:
 
 ```bash
-.venv/bin/python exercises/e02_service.py
+.venv/bin/python exercises/engineering/e02_service.py
 ```
 
 Сервис слушает только локальный адрес 127.0.0.1:8000.
@@ -53,11 +53,11 @@ curl -X POST http://127.0.0.1:8000/predict -H 'Content-Type: application/json' -
 Ошибочные входные данные дают 422. RuntimeError вычисления — 500 с detail;
 подробности записываются в журнал. Ошибка загрузки модели прерывает запуск.
 
-Пример отдельного Python-клиента: exercises/e02_client.py.
+Пример отдельного Python-клиента: exercises/engineering/e02_client.py.
 Функцию request_prediction заполняет ученик на этапе 8, затем запускает:
 
 ```bash
-.venv/bin/python exercises/e02_client.py
+.venv/bin/python exercises/engineering/e02_client.py
 ```
 
 Она отправляет HTTP-запрос работающему сервису. Не импортирует приложение и
@@ -67,8 +67,8 @@ curl -X POST http://127.0.0.1:8000/predict -H 'Content-Type: application/json' -
 
 ```bash
 .venv/bin/python -m pytest tests/e02 -v
-.venv/bin/python exercises/e02_sql.py
-.venv/bin/python exercises/e02_eda.py
+.venv/bin/python exercises/engineering/e02_sql.py
+.venv/bin/python exercises/engineering/e02_eda.py
 ```
 
 API-тесты используют тестовую замену модели: проверяют работу API, не качество

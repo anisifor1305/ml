@@ -3,7 +3,7 @@
 ## Где писать
 
 SQL-запросы пиши в `exercises/sql/lesson_10/01.sql` … `15.sql`.
-Файл `exercises/lesson_10.py` — готовый проверяющий инструмент, его реализовывать не нужно.
+Файл `exercises/block_00_tools/lesson_10.py` — готовый проверяющий инструмент, его реализовывать не нужно.
 В каждом SQL-файле уже есть условие; добавь один SELECT под TODO.
 `expected.json` содержит ожидаемые результаты, но не SQL-решения.
 
@@ -17,7 +17,7 @@ Docker на момент подготовки не установлен. Postgre
 
 ```bash
 .venv/bin/python scripts/lesson10_db.py start
-.venv/bin/python exercises/lesson_10.py --task 1
+.venv/bin/python exercises/block_00_tools/lesson_10.py --task 1
 ```
 
 `start` запускает сервер и загружает таблицы в схему lesson10; повторный запуск
@@ -32,7 +32,7 @@ Docker на момент подготовки не установлен. Postgre
 План заполненного запроса:
 
 ```bash
-.venv/bin/python exercises/lesson_10.py --explain 6
+.venv/bin/python exercises/block_00_tools/lesson_10.py --explain 6
 ```
 
 Открыть интерактивный psql:
@@ -60,7 +60,7 @@ Docker-вариант не запускался при подготовке, п�
 
 ```bash
 .venv/bin/python scripts/lesson10_db.py start --backend docker
-.venv/bin/python exercises/lesson_10.py --task 1 --backend docker
+.venv/bin/python exercises/block_00_tools/lesson_10.py --task 1 --backend docker
 .venv/bin/python scripts/lesson10_db.py shell --backend docker
 .venv/bin/python scripts/lesson10_db.py stop --backend docker
 ```

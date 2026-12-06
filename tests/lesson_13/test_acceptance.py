@@ -9,7 +9,7 @@ import numpy as np
 import pytest
 from omegaconf import OmegaConf
 
-from exercises import lesson_13 as lesson
+from exercises.block_00_tools import lesson_13 as lesson
 
 
 @pytest.fixture
