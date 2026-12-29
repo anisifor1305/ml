@@ -1,36 +1,37 @@
-"""mldata — библиотека потоковой обработки таблиц и базовых ML-операций."""
+"""mldata: таблицы и ML-операции, с загрузкой подмодулей по необходимости."""
 
-from mldata.config import ExperimentConfig
-from mldata.dataset import TableDataset, stream_csv
-from mldata.ops import (
-    euclidean_distance_naive,
-    euclidean_distance_vectorized,
-    minmax_scale_naive,
-    minmax_scale_vectorized,
-    relu_naive,
-    relu_vectorized,
-    standardize_naive,
-    standardize_vectorized,
-    weighted_sum_naive,
-    weighted_sum_vectorized,
-)
-from mldata.stats import describe
+from importlib import import_module as _import_module
 
 __version__ = "0.1.0"
 
-__all__ = [
-    "ExperimentConfig",
-    "TableDataset",
-    "stream_csv",
-    "minmax_scale_naive",
-    "minmax_scale_vectorized",
-    "standardize_naive",
-    "standardize_vectorized",
-    "relu_naive",
-    "relu_vectorized",
-    "euclidean_distance_naive",
-    "euclidean_distance_vectorized",
-    "weighted_sum_naive",
-    "weighted_sum_vectorized",
-    "describe",
-]
+_EXPORTS = {
+    "ExperimentConfig": "config",
+    "TableDataset": "dataset",
+    "stream_csv": "dataset",
+    "minmax_scale_naive": "ops",
+    "minmax_scale_vectorized": "ops",
+    "standardize_naive": "ops",
+    "standardize_vectorized": "ops",
+    "relu_naive": "ops",
+    "relu_vectorized": "ops",
+    "euclidean_distance_naive": "ops",
+    "euclidean_distance_vectorized": "ops",
+    "weighted_sum_naive": "ops",
+    "weighted_sum_vectorized": "ops",
+    "describe": "stats",
+}
+__all__ = list(_EXPORTS)
+
+
+def __getattr__(name):
+    """Сохраняет прежние импорты, не загружая pandas для независимой linalg."""
+    module_name = _EXPORTS.get(name)
+    if module_name is None:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    value = getattr(_import_module(f"{__name__}.{module_name}"), name)
+    globals()[name] = value
+    return value
+
+
+def __dir__():
+    return sorted(set(globals()) | set(__all__))

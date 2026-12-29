@@ -1,0 +1,16 @@
+# Среда E03: версии из проверенного локального окружения.
+numpy==2.0.2
+fastapi==0.128.8
+uvicorn==0.39.0
+pydantic==2.13.5
+pydantic_core==2.46.5
+starlette==0.49.3
+anyio==4.12.1
+annotated-types==0.7.0
+annotated-doc==0.0.5
+typing_extensions==4.16.0
+typing-inspection==0.4.2
+idna==3.20
+click==8.1.8
+h11==0.16.0
+exceptiongroup==1.3.1; python_version < "3.11"

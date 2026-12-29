@@ -1,0 +1,18 @@
+# TODO этапа 5: исключи .git, .venv, кэши, notebooks, outputs,
+# tmp_visuals, локальные данные и .env-файлы.
+# Этот файл действует для infra/e03/Dockerfile при контексте — корне проекта.
+.git
+.venv
+.env
+.ruff_cache
+.vscode
+.pytest_cache
+.lesson10_pg
+.github
+tmp_visuals/
+notebooks/
+exercises/outputs/
+data/
+exercises/data/
+**/__pycache__/
+.env.*

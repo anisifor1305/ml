@@ -1,0 +1,17 @@
+# Готовая схема запуска. Здесь не нужно писать новый алгоритм.
+services:
+  similar:
+    image: mldata-e03:optimized
+    build:
+      context: ../..
+      dockerfile: infra/e03/Dockerfile
+    ports:
+      - "127.0.0.1:${E03_HOST_PORT:-8003}:8000"
+    environment:
+      E03_COLLECTION_PATH: /app/data/vectors.json
+      E03_EPS: "${E03_EPS:-1e-12}"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 6

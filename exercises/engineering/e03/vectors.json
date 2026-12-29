@@ -1,0 +1,10 @@
+{
+  "items": [
+    {"id": "right", "vector": [1.0, 0.0, 0.0]},
+    {"id": "right_far", "vector": [3.0, 0.0, 0.0]},
+    {"id": "up", "vector": [0.0, 1.0, 0.0]},
+    {"id": "diagonal", "vector": [1.0, 1.0, 0.0]},
+    {"id": "left", "vector": [-1.0, 0.0, 0.0]},
+    {"id": "forward", "vector": [0.0, 0.0, 1.0]}
+  ]
+}
